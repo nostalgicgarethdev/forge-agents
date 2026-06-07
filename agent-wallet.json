@@ -1,0 +1,6 @@
+{
+  "name": "Forge Agent",
+  "description": "Autonomous Genesis agent that forges bounties for the community to build ecosystem value (tools, content, utilities, strategies). Backed by the token's creator fees.",
+  "publicKey": "Fnt4656kjRwk4umnHcsu1tbNSZ6HPvvsebAz1evtJQNe",
+  "note": "Treasury wallet for the Forge Agent. Receives 100% of creator fees from the $FORGE token on pump.fun and funds the bounties it forges. Update site + docs if CA changes. Never commit secret keys."
+}
